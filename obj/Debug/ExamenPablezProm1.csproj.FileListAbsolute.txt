@@ -1,0 +1,7 @@
+C:\Users\alumnotlsch\source\repos\ExamenPablezProm1\obj\Debug\ExamenPablezProm1.csproj.AssemblyReference.cache
+C:\Users\alumnotlsch\source\repos\ExamenPablezProm1\obj\Debug\ExamenPablezProm1.csproj.CoreCompileInputs.cache
+C:\Users\alumnotlsch\source\repos\ExamenPablezProm1\bin\Debug\ExamenPablezProm1.exe.config
+C:\Users\alumnotlsch\source\repos\ExamenPablezProm1\bin\Debug\ExamenPablezProm1.exe
+C:\Users\alumnotlsch\source\repos\ExamenPablezProm1\bin\Debug\ExamenPablezProm1.pdb
+C:\Users\alumnotlsch\source\repos\ExamenPablezProm1\obj\Debug\ExamenPablezProm1.exe
+C:\Users\alumnotlsch\source\repos\ExamenPablezProm1\obj\Debug\ExamenPablezProm1.pdb
